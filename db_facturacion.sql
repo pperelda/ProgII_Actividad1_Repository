@@ -1,0 +1,114 @@
+USE [FACTURACION]
+GO
+/****** Object:  Table [dbo].[T_ARTICULOS]    Script Date: 9/9/2025 20:08:39 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[T_ARTICULOS](
+	[id] [int] IDENTITY(1,1) NOT NULL,
+	[nombre] [varchar](50) NULL,
+	[precio] [decimal](10, 2) NULL,
+ CONSTRAINT [pk_articulos] PRIMARY KEY CLUSTERED 
+(
+	[id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[T_DETALLES_FACTURAS]    Script Date: 9/9/2025 20:08:39 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[T_DETALLES_FACTURAS](
+	[id] [int] IDENTITY(1,1) NOT NULL,
+	[articulo] [int] NULL,
+	[cantidad] [int] NULL,
+ CONSTRAINT [pk_detalle_factura] PRIMARY KEY CLUSTERED 
+(
+	[id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[T_FACTURAS]    Script Date: 9/9/2025 20:08:39 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[T_FACTURAS](
+	[nro_factura] [int] IDENTITY(1,1) NOT NULL,
+	[fecha] [date] NULL,
+	[forma_pago] [int] NULL,
+	[cliente] [varchar](50) NULL,
+	[detalle_factura] [int] NULL,
+ CONSTRAINT [pk_facturas] PRIMARY KEY CLUSTERED 
+(
+	[nro_factura] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[T_FORMAS_PAGO]    Script Date: 9/9/2025 20:08:39 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[T_FORMAS_PAGO](
+	[id] [int] IDENTITY(1,1) NOT NULL,
+	[nombre] [varchar](50) NULL,
+ CONSTRAINT [pk_formas_pago] PRIMARY KEY CLUSTERED 
+(
+	[id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+ALTER TABLE [dbo].[T_DETALLES_FACTURAS]  WITH CHECK ADD  CONSTRAINT [fk_detalles_facturas_articulos] FOREIGN KEY([articulo])
+REFERENCES [dbo].[T_ARTICULOS] ([id])
+GO
+ALTER TABLE [dbo].[T_DETALLES_FACTURAS] CHECK CONSTRAINT [fk_detalles_facturas_articulos]
+GO
+ALTER TABLE [dbo].[T_FACTURAS]  WITH CHECK ADD  CONSTRAINT [fk_detalles_facturas] FOREIGN KEY([detalle_factura])
+REFERENCES [dbo].[T_DETALLES_FACTURAS] ([id])
+GO
+ALTER TABLE [dbo].[T_FACTURAS] CHECK CONSTRAINT [fk_detalles_facturas]
+GO
+ALTER TABLE [dbo].[T_FACTURAS]  WITH CHECK ADD  CONSTRAINT [fk_formas_pago] FOREIGN KEY([forma_pago])
+REFERENCES [dbo].[T_FORMAS_PAGO] ([id])
+GO
+ALTER TABLE [dbo].[T_FACTURAS] CHECK CONSTRAINT [fk_formas_pago]
+GO
+/****** Object:  StoredProcedure [dbo].[SP_GUARDAR_ARTICULO]    Script Date: 9/9/2025 20:08:39 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [dbo].[SP_GUARDAR_ARTICULO] 
+@id int,
+@nombre varchar(50),
+@precio decimal (10,2)
+AS
+BEGIN
+	IF @id = 0
+		BEGIN
+			insert into T_ARTICULOS (nombre, precio) 
+			values (@nombre, @precio)
+		END
+	ELSE
+		BEGIN
+			update T_ARTICULOS
+			set nombre = @nombre,
+				precio = @precio
+			where id = @id
+		END
+END
+GO
+/****** Object:  StoredProcedure [dbo].[SP_RECUPERAR_ARTICULOS]    Script Date: 9/9/2025 20:08:39 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE PROCEDURE [dbo].[SP_RECUPERAR_ARTICULOS]
+AS
+BEGIN
+	SELECT * FROM T_ARTICULOS
+END
+GO

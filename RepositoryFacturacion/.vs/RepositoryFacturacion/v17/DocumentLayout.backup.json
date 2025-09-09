@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|c:\\users\\pablo\\tup\\cuatrimestre ii\\programacion ii\\ejercicios\\actividad1\\repositoryfacturacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|c:\\users\\pablo\\tup\\cuatrimestre ii\\programacion ii\\ejercicios\\actividad1\\repositoryfacturacion\\data\\datahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|solutionrelative:data\\datahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|c:\\users\\pablo\\tup\\cuatrimestre ii\\programacion ii\\ejercicios\\actividad1\\repositoryfacturacion\\data\\articulorepositoryado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|solutionrelative:data\\articulorepositoryado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|c:\\users\\pablo\\tup\\cuatrimestre ii\\programacion ii\\ejercicios\\actividad1\\repositoryfacturacion\\repositoryfacturacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|solutionrelative:repositoryfacturacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|c:\\users\\pablo\\tup\\cuatrimestre ii\\programacion ii\\ejercicios\\actividad1\\repositoryfacturacion\\domain\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|solutionrelative:domain\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|c:\\users\\pablo\\tup\\cuatrimestre ii\\programacion ii\\ejercicios\\actividad1\\repositoryfacturacion\\data\\iarticulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|solutionrelative:data\\iarticulorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|c:\\users\\pablo\\tup\\cuatrimestre ii\\programacion ii\\ejercicios\\actividad1\\repositoryfacturacion\\domain\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|solutionrelative:domain\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|c:\\users\\pablo\\tup\\cuatrimestre ii\\programacion ii\\ejercicios\\actividad1\\repositoryfacturacion\\domain\\formapago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|solutionrelative:domain\\formapago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|c:\\users\\pablo\\tup\\cuatrimestre ii\\programacion ii\\ejercicios\\actividad1\\repositoryfacturacion\\domain\\detallefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DCF2C56-1AE6-4003-B8B6-286E57239BE4}|RepositoryFacturacion.csproj|solutionrelative:domain\\detallefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataHelper.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Data\\DataHelper.cs",
+              "RelativeDocumentMoniker": "Data\\DataHelper.cs",
+              "ToolTip": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Data\\DataHelper.cs",
+              "RelativeToolTip": "Data\\DataHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T23:21:17.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IArticuloRepository.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Data\\IArticuloRepository.cs",
+              "RelativeDocumentMoniker": "Data\\IArticuloRepository.cs",
+              "ToolTip": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Data\\IArticuloRepository.cs",
+              "RelativeToolTip": "Data\\IArticuloRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T13:57:12.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormaPago.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Domain\\FormaPago.cs",
+              "RelativeDocumentMoniker": "Domain\\FormaPago.cs",
+              "ToolTip": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Domain\\FormaPago.cs",
+              "RelativeToolTip": "Domain\\FormaPago.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T22:22:01.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DetalleFactura.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Domain\\DetalleFactura.cs",
+              "RelativeDocumentMoniker": "Domain\\DetalleFactura.cs",
+              "ToolTip": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Domain\\DetalleFactura.cs",
+              "RelativeToolTip": "Domain\\DetalleFactura.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAArwBIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T22:09:25.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Articulo.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Domain\\Articulo.cs",
+              "RelativeDocumentMoniker": "Domain\\Articulo.cs",
+              "ToolTip": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Domain\\Articulo.cs",
+              "RelativeToolTip": "Domain\\Articulo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T21:59:40.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Domain\\Factura.cs",
+              "RelativeDocumentMoniker": "Domain\\Factura.cs",
+              "ToolTip": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Domain\\Factura.cs",
+              "RelativeToolTip": "Domain\\Factura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T21:58:53.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RepositoryFacturacion.csproj",
+              "DocumentMoniker": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\RepositoryFacturacion.csproj",
+              "RelativeDocumentMoniker": "RepositoryFacturacion.csproj",
+              "ToolTip": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\RepositoryFacturacion.csproj",
+              "RelativeToolTip": "RepositoryFacturacion.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-06T21:57:52.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T21:56:19.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ArticuloRepositoryADO.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Data\\ArticuloRepositoryADO.cs",
+              "RelativeDocumentMoniker": "Data\\ArticuloRepositoryADO.cs",
+              "ToolTip": "C:\\Users\\pablo\\TUP\\CUATRIMESTRE II\\PROGRAMACION II\\Ejercicios\\Actividad1\\RepositoryFacturacion\\Data\\ArticuloRepositoryADO.cs",
+              "RelativeToolTip": "Data\\ArticuloRepositoryADO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T14:08:06.87Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
